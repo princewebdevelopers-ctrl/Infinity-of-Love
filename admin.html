@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard - SARA Book Store</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <header>
+    <h1>📊 Admin Dashboard</h1>
+  </header>
+
+  <!-- Author Photo -->
+  <section>
+    <h2>Change Author Photo</h2>
+    <input type="file" id="authorPhotoInput">
+    <button onclick="updateAuthorPhoto()">Upload</button>
+  </section>
+
+  <!-- Slideshow Manager -->
+  <section>
+    <h2>Manage Slideshow Photos</h2>
+    <label>Photo 1: <input type="file" id="slide1"></label><br>
+    <label>Photo 2: <input type="file" id="slide2"></label><br>
+    <label>Photo 3: <input type="file" id="slide3"></label><br>
+    <button onclick="updateSlideshow()">Update Slideshow</button>
+  </section>
+
+  <!-- Book Manager -->
+  <section>
+    <button onclick="deleteDefaultBooks()">Delete Default Books</button>
+<button onclick="resetToDefaultBooks()">Reset to Default Books</button>
+<button onclick="deleteNewlyAddedBooks()">Delete Newly Added Books</button>
+
+    <h2>Manage Books</h2>
+    <form id="bookForm">
+      <input type="text" id="bookName" placeholder="Book Name" required>
+      <input type="number" id="bookPrice" placeholder="Price" required>
+      <input type="file" id="bookCover" required>
+      <button type="submit">Add Book</button>
+    </form>
+<h3>Current Books</h3>
+<div id="bookList"></div>
+<button onclick="saveChanges()">Save Changes</button>
+
+    
+  </section>
+  <h2>Edit Announcement</h2>
+<textarea id="announcementInput" rows="3" cols="40" placeholder="Enter announcement text here"></textarea>
+<br>
+<button onclick="saveAnnouncement()">Save Announcement</button>
+
+
+  <script src="admin.js"></script>
+  <h2>Edit Author Photo</h2>
+<input type="file" id="authorPhotoInput" accept="image/*">
+<br>
+<button onclick="saveAuthorPhoto()">Save Author Photo</button>
+
+</body>
+</html>
